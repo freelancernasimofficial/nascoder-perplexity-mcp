@@ -2,6 +2,10 @@
 
 🧠 **FIXED 2025 EDITION** - Advanced Perplexity AI integration with correct API models and comprehensive features.
 
+<a href="https://glama.ai/mcp/servers/@freelancernasimofficial/nascoder-perplexity-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@freelancernasimofficial/nascoder-perplexity-mcp/badge" alt="NasCoder Perplexity Ultra-Pro MCP server" />
+</a>
+
 ## Features
 
 ✅ **Correct 2025 Perplexity API models**
